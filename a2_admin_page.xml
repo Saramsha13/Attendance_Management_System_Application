@@ -1,0 +1,83 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light"
+    android:gravity="center_horizontal"
+    android:paddingBottom="20dp">
+
+    <!-- Header -->
+    <include layout="@layout/a0_header" />
+    <com.example.attendancemanagementsystem.a0_menu
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Students Button -->
+    <Button
+        android:id="@+id/btnStudents"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Students List"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="50sp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/gradient_teal"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:elevation="6dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/rounded_button"/>
+
+    <!-- Teachers Button -->
+    <Button
+        android:id="@+id/btnTeachers"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Manage Teachers"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginVertical="12dp"
+        android:backgroundTint="@color/gradient_teal"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:elevation="6dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/rounded_button"/>
+
+    <!-- Attendance Button -->
+    <Button
+        android:id="@+id/btnAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Manage Attendance"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginVertical="12dp"
+        android:backgroundTint="@color/gradient_teal"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:elevation="6dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/rounded_button"/>
+
+    <!-- Report Button -->
+    <Button
+        android:id="@+id/btnReport"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Attendance Report"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginVertical="12dp"
+        android:backgroundTint="@color/gradient_teal"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:elevation="6dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/rounded_button"/>
+
+    <!-- Footer -->
+    <include layout="@layout/a0_footer"/>
+
+</LinearLayout>
